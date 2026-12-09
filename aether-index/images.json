@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T05:30:42.708776+00:00",
+  "updated_at": "2026-12-09T12:47:54.156421+00:00",
   "images": [
     {
       "id": "1e4fb4b9-55e8-440f-8468-963d2b1a7491",
@@ -36,6 +36,13 @@
       "sha": "dcc05efcf9babbafcf6b91ec489a3fd68eaad07c",
       "size": 117054,
       "status": "active"
+    },
+    {
+      "id": "bf37b819-e90e-4ba6-915c-6ba7ad228d5f",
+      "path": "wallpapers/aether-upload-smoke-test-20261209.png",
+      "sha": "222bb4b3420416fb01cceb424f8c847d308af02d",
+      "size": 84,
+      "status": "active"
     }
   ]
-}
+}\n
