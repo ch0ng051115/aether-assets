@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-09T05:30:42.708776+00:00",
+  "images": [
+    {
+      "id": "1e4fb4b9-55e8-440f-8468-963d2b1a7491",
+      "path": "wallpapers/cloud1.jpg",
+      "sha": "454cf1d33bccc541acf8b56be9ced4203ce061d3",
+      "size": 74624,
+      "status": "active"
+    },
+    {
+      "id": "ed09467e-6a4d-460a-909b-dc3b6c7eaeaa",
+      "path": "wallpapers/cloud.jpg",
+      "sha": "5f5de7e4a3198c79763690a551483683f8a123b9",
+      "size": 37432,
+      "status": "active"
+    },
+    {
+      "id": "e2169da4-aff1-42a3-b6bc-9d3e1b39d018",
+      "path": "wallpapers/pin_656399714427508496_25 Aesthetic Cloud Wallpapers For iPhone (Free Download!).jpg",
+      "sha": "45ab8fabf4f23ea6306d09e22c6e53427ce70e55",
+      "size": 55750,
+      "status": "active"
+    },
+    {
+      "id": "fbecf949-d578-4bac-9d3c-78f4b4bd4779",
+      "path": "wallpapers/pin_661184789092020525.jpg",
+      "sha": "4709e58c84b9819b92d0c2bbab314e852c57272a",
+      "size": 88873,
+      "status": "active"
+    },
+    {
+      "id": "d8fd3f3a-fc17-4fd2-becf-875f8de2ba3e",
+      "path": "wallpapers/pin_885309239244742890.jpg",
+      "sha": "dcc05efcf9babbafcf6b91ec489a3fd68eaad07c",
+      "size": 117054,
+      "status": "active"
+    }
+  ]
+}
